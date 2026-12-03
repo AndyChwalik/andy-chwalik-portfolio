@@ -1,4 +1,4 @@
-# Final Project – [Topic]
+# Final Project – Multitool Attachment
 
 ## Objective
 
@@ -326,5 +326,78 @@ Now that both of the parts are completed, I put it all into an assembly. When I 
 </p>
 
 If you are curious about my CAD files, here is my [main part](Initial_clip.SLDPRT), my [clip](initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
+
+### Testing Critical Features
+
+The most important part of my design is probably the universal attachment. Even though I couldn't figure out how to make my own universal attachment on my part, I was able to find other designs online that did. This was the first part that I found with the universal fit: [oscillating saw blade](Hoja-de-Sierra-multitarea.SLDPRT). Below is a picture of it
+
+<p align="center">
+  <img src="Hoja-de-sierra.png" alt="Online attachment" style="width:100%; height=auto"/>
+</p>
+
+If I can use the universal fit on this attachment, it will allow me to test with different tolerances. I decided to test my designs using the laser cutter because it would be much cheaper to use than SLA. It will also give me an understanding of how tight the tolerances actually are on the multitools.
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="fit_test_sketch.png" alt="fit test" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        To test this on my own, I had to somehow isolate the universal fit to be by itself. To do this, I found out you could copy and paste sketches into CAD designs. Knowing this, I copied the dimensions of where the universal fit is and then pasted the sketch onto that now copied surface. Doing so should leave me with just the universal fit and the area it's own.
+      </div>
+    </td>
+  </tr>
+  <table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="fit_test_scale.png" alt="fit test scale" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I realized I pasted the sketch in backwards, so I flipped it around and then extended the material it covered. Using this extended material, I mirrored the design over the middle so that I had two different universal fits.
+      </div>
+    </td>
+  </tr>
+  <table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="indicator.png" alt="indicator" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then scaled one of the universal fits by 0.95 so that it matched the tolerance I was looking for. To know which one is which, I created a line above the fit that I scaled down.
+      </div>
+    </td>
+  </tr>
+  <table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="test_inkscape.png" alt="test inkscape" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Now that I had my part, I put exported the top face as a DXF file, and then imported it into inkscape. Nothing stood out to me as strange, so I decided to export it to epilogue.
+      </div>
+    </td>
+  </tr>
+  <table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="test_epilogue.png" alt="test epilogue" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        When I exported it into inkscape, I made sure to import the correct materials and selected vector. I used the default settings for that because it has not failed me yet.
+      </div>
+    </td>
+  </tr>
+  </table>
+
+Once I laser cut my design, here is what it looked like. I thought it came out well, but when I went to home depot, I realized that the universal fit I copied was too large for the actual tool. This means the part I looked at online also did the universal fit incorrectly or something weird happened during copying and pasting the sketch. To make the most of my design, I overlapped what the connecting parts should be and see if the holes are big enough. When I compared both sides, I didn't notice a difference at all, so this made me come to the conclusion that my tolerance isn't large enough to be affected by the universal fit. I should be able to print at the nominal value, and it should still attach to the multitool as intended.
+
+<p align="center">
+  <img src="test_print.png" alt="test print" style="width:100%; height=auto"/>
+</p>
 
 ## Part 2
