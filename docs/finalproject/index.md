@@ -686,7 +686,7 @@ The only thing that I thought was super important when 3D printing was the orien
 When adding supports, all I did was select the auto painting button. This has worked for me on every project in the past, so I thought it would be fine to use for this project as well. Once I had the supports in place, I went to slicing my design. When looking at the available 3D printers, it looked like the only thing that was available was PLA, so I selected generic PLA for my print. I also increased the infill% from 15% all the way to 50% to try and withstand the vibrations from the multitool. I left all of the other settings on default, and exported it to a flash drive. The print said it will take about 1 hour and 12 minutes, which isn't as long as SLA printing.
 
 <p align="center">
-  <img src="final_print_orientation.png" alt="final print orientation" style="width:100%; height=auto"/>
+  <img src="print_orientation.png" alt="final print orientation" style="width:100%; height=auto"/>
 </p>
 
 #### Final Assembly
