@@ -461,12 +461,6 @@ Making the universal attachment part out of wood complicates things because that
 
 I also wanted to change how my sand paper attached to my design. I don't like the snap fit I had original designed, and I think it would be better if I could slide the sand paper into the part and then press down on it with another piece of wood. I think this would better secure the sandpaper to the part. To do this, I would have to get rid of the sloped edges I had previously. I think that is fine because if I round the edges to my part, you could use the rounded sides to get into the grooves.
 
-Before I made any changes to the design, I created an equation table with important values I needed. The main values I was worried about was the fit between the laser cut wood and the PETG components.
-
-<p align="center">
-  <img src="equation_table.png" alt="equation table" style="width:100%; height=auto"/>
-</p>
-
 #### Universal Fit
 
 When making the universal fit, I decided to use the kerf I found in Lab #9. It seemed pretty consistent and should work for this project as well. That means the tolerance for the laser cut part will be 0.016in. That is roughly how much material is burned away during laser cutting.
@@ -544,9 +538,137 @@ When making the universal fit, I decided to use the kerf I found in Lab #9. It s
   </tr>
 </table>
 
+#### Main Part
 
+Before I made any changes to the design, I created an equation table with important values I needed. The main values I was worried about was the fit between the laser cut wood and the PETG components.
 
-  
+<p align="center">
+  <img src="equation_table.png" alt="equation table" style="width:100%; height=auto"/>
+</p>
+
+##### Universal Fit Connection
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="fit_cutout_sketch.png" alt="fit cutout sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        The first thing I wanted to do was make a slot that could fit the universal fit part inside of it. To do this, I created a box that used the global variables I created for the universal fit. I made sure that everything was centered.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="fit_cutout_extrude.png" alt="fit cutout extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then extruded this sketch by the slot_length variable with the tolerance added on the end. This should be the perfect length for the universal fit part.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="fit_hole_location.png" alt="fit hole location" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Next, I needed to create a hole to match where I put the hole on the universal fit. I used the slot_length global variable and subtracted it by 0.3in when measuring from the front of the connection. I did this because that should be how far the universal fit slides in subtracted by the radius and tolerance. Since the tolerance was already included in the location, that is why I kept the diameter is 0.5in.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="fit_hole_location_extrude.png" alt="fit hole location extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then cut out the material so that the bolt could connect the two parts.
+      </div>
+    </td>
+  </tr>
+</table>
+
+##### Sanding Part
+
+With my new design, I basically had to delete this entire section of the part. The new design will be a flat design with a slot cutout through the interior of the section for a wood piece to slide through.
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="base_sketch.png" alt="base sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Since the sanding part is flat again, I created a box on the bottom of the neck that will go out 2in, similar to my initial design. I decided to add extra surface by making another box that is 1in towards the universal attachment. I was thinking that you could wrap the sandpaper around the back, creating a larger surface to sand from.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="base_extrude.png" alt="base extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then extruded this by my slot thickness plus 3mm. The slot thickness is so that I can slide my wood block into the slot and the 3mm is just to add material onto the design.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="sandpaper_sketch.png" alt="sandpaper sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Next, I needed to create a cutout for the wood block to slide into. TO do this I went to the front of my sanding part, and created a sketch on the very edge. I made the width of the slot equal to the slot_width global variable + the tolerance variable. I did the same thing with the thickness but with the slot_thickness variable. I then centered the design and created a little area at the top the sand paper can fold over. The dimensions isn't incredibly important, which is why there are no equations associated with it.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="sandpaper_extrude.png" alt="sandpaper extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then extruded this sketch 1.75in so that it would take up most of the sandpaper attachment part. This should maximize the sandpaper that can be attached to my design.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="sanding_part.png" alt="sanding part" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        My finishing touches was to copy that process to for the back ledge I made and then round all of the edges. 
+      </div>
+    </td>
+  </tr>
+</table>
+
+##### Wood Block Weights
+
+The finishing parts for my design are to add those wood blocks to keep the sandpaper in place. To do this, I just made sketches that used the same width I have been using for all of my previous parts with the length I made in the last design. Here are the two sketchs:
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="plate1.png" alt="plate1" style="width:100%; height:auto;">
+    </td>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="plate2.png" alt="plate2" style="width:100%; height:auto;">
+    </td>
+  </tr>
+</table>
+
+I followed the same process as before when laser cutting the universal fit: import the sketches into inkscape and then print it into epilogue with the vector settings for 3mm wood.
+
+#### Assembly
+
+Now that I had my designed parts, I could put everything into an assembly 
+
   
 
 
