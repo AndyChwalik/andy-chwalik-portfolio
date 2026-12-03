@@ -351,7 +351,7 @@ If I can use the universal fit on this attachment, it will allow me to test with
   <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
-      <img src="fit_test_scale.png" alt="fit test scale" style="width:100%; height:auto;">
+      <img src="fit_tet_scale.png" alt="fit test scale" style="width:100%; height:auto;">
     </td>
     <td style="width:40%; padding:28px; vertical-align:middle;"">
       <div style="font-size:14px;">
