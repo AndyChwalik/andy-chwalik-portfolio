@@ -400,4 +400,7 @@ Once I laser cut my design, here is what it looked like. I thought it came out w
   <img src="test_print.png" alt="test print" style="width:100%; height=auto"/>
 </p>
 
+### Video
+
+
 ## Part 2
