@@ -1,4 +1,4 @@
-<img width="2559" height="1422" alt="image" src="https://github.com/user-attachments/assets/fe1400eb-99ce-4ed0-a814-19d8da1b4e08" /># Final Project – [Topic]
+# Final Project – [Topic]
 
 ## Objective
 
