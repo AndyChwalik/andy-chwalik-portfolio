@@ -262,7 +262,6 @@ I had issues doing the actual universal fit onto my part, so I measured the widt
       </div>
     </td>
   </tr>
-  <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
       <img src="clip_extrude.png" alt="clip extrude" style="width:100%; height:auto;">
@@ -273,7 +272,6 @@ I had issues doing the actual universal fit onto my part, so I measured the widt
       </div>
     </td>
   </tr>
-  <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
       <img src="bridge.png" alt="bridge" style="width:100%; height:auto;">
@@ -284,7 +282,6 @@ I had issues doing the actual universal fit onto my part, so I measured the widt
       </div>
     </td>
   </tr>
-  <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
       <img src="snap_fit_sketch.png" alt="snap fit sketch" style="width:100%; height:auto;">
@@ -315,7 +312,7 @@ I had issues doing the actual universal fit onto my part, so I measured the widt
       </div>
     </td>
   </tr>
-  </table>
+</table>
 
 ##### Assembly
 
@@ -348,7 +345,6 @@ If I can use the universal fit on this attachment, it will allow me to test with
       </div>
     </td>
   </tr>
-  <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
       <img src="fit_tet_scale.png" alt="fit test scale" style="width:100%; height:auto;">
@@ -359,7 +355,6 @@ If I can use the universal fit on this attachment, it will allow me to test with
       </div>
     </td>
   </tr>
-  <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
       <img src="indicator.png" alt="indicator" style="width:100%; height:auto;">
@@ -370,7 +365,6 @@ If I can use the universal fit on this attachment, it will allow me to test with
       </div>
     </td>
   </tr>
-  <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
       <img src="test_inkscape.png" alt="test inkscape" style="width:100%; height:auto;">
@@ -381,7 +375,6 @@ If I can use the universal fit on this attachment, it will allow me to test with
       </div>
     </td>
   </tr>
-  <table style="width:100%;">
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
       <img src="test_epilogue.png" alt="test epilogue" style="width:100%; height:auto;">
@@ -392,7 +385,7 @@ If I can use the universal fit on this attachment, it will allow me to test with
       </div>
     </td>
   </tr>
-  </table>
+</table>
 
 Once I laser cut my design, here is what it looked like. I thought it came out well, but when I went to home depot, I realized that the universal fit I copied was too large for the actual tool. This means the part I looked at online also did the universal fit incorrectly or something weird happened during copying and pasting the sketch. To make the most of my design, I overlapped what the connecting parts should be and see if the holes are big enough. When I compared both sides, I didn't notice a difference at all, so this made me come to the conclusion that my tolerance isn't large enough to be affected by the universal fit. I should be able to print at the nominal value, and it should still attach to the multitool as intended.
 
