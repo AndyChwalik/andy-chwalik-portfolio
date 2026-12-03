@@ -393,6 +393,8 @@ Once I laser cut my design, here is what it looked like. I thought it came out w
   <img src="test_print.png" alt="test print" style="width:100%; height=auto"/>
 </p>
 
+I also took note of the diameter of the fit on the tool because that would be crucial to know when I try to find a new universal fit for the final design. The universal fit looks like a circle with some legs poking out of it, so if I can find a fit that matches this diameter, there is a good chance that it will fit on the multitool as well.
+
 ### Video
 
 
@@ -459,8 +461,92 @@ Making the universal attachment part out of wood complicates things because that
 
 I also wanted to change how my sand paper attached to my design. I don't like the snap fit I had original designed, and I think it would be better if I could slide the sand paper into the part and then press down on it with another piece of wood. I think this would better secure the sandpaper to the part. To do this, I would have to get rid of the sloped edges I had previously. I think that is fine because if I round the edges to my part, you could use the rounded sides to get into the grooves.
 
-#### Main Part
+Before I made any changes to the design, I created an equation table with important values I needed. The main values I was worried about was the fit between the laser cut wood and the PETG components.
+
+<p align="center">
+  <img src="equation_table.png" alt="equation table" style="width:100%; height=auto"/>
+</p>
+
+#### Universal Fit
+
+When making the universal fit, I decided to use the kerf I found in Lab #9. It seemed pretty consistent and should work for this project as well. That means the tolerance for the laser cut part will be 0.016in. That is roughly how much material is burned away during laser cutting.
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="inspo.png" alt="inspiration" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        The first thing I wanted to create is the universal fit. I found a new design online that showed their parts being attached to an actual tool, so I thought it would be much more trustworthy than the previous design I found.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="universal_fit.png" alt="universal fit" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        To make sure I didn't accidentally scale the design, I opened the file as is and isolated the part in that file. I couldn't change any of the dimensions in the file for some reason, but the diameter of the fit looks correct based on the measurements I took when testing out my previous universal fit.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="universal_fit_bolt_box.png" alt="bolt box attachment" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        The next thing I had to do was create an attachment to the rest of the part. I decided to create a box design that has the same width as the universal attachment and a length of 1.5in. I thought 1.5in would be plenty of length to clear the mulitool while adding a hole to connect the main part with the universal fit. 
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="universal_fit_bolt.png" alt="bolt attachment" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I now had to make a hole for where a bolt will go to attach the universal fit with the rest of the design. I wanted the bolt to have a diameter of 0.5in, so I made the diameter of the hole 0.484 to account for the kerf. I then wanted the bolt to be 90 thousandths of an inch from the back wall so that I made sure to clear the multitool when attaching the bolt.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="universal_fit_inkscape.png" alt="universal fit inkscape" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Both of the CAD files were done, so I imported both of them into inkscape. I then lined them up to make sure they connected correctly. Once they were aligned, I deleted the line created from where the bolt will go. This gave me a perfect outline for what I wanted my universal fit to look like.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="universal_fit_epilogue.png" alt="universal fit epilogue" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then imported the inkscape file into epilogue. I made sure to select vector and apply the settings for 3mm wood. I was questioning whether or not I should do more than 1 cycle, but I decided to keep it as 1 cycle.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="universal_fit_epilogue.png" alt="universal fit epilogue" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Here is what it looked like once I laser cut the part out. When I tested this fit on the same multitool, it fit! That means I can move onto making the rest of the attachment.
+      </div>
+    </td>
+  </tr>
+</table>
 
 
+
+  
+  
 
 
