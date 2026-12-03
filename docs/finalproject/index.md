@@ -698,3 +698,13 @@ I forgot to record the printing process for my printed part, but I ran into no i
 </p>
 
 I think my design turned out really well. The only thing I am concerned about is the thickness of the PLA printed part. I am worried that it may be too thin when my mom actually tests it out. I won't know until after the project is done, but it should be a simple fix if it can't hold up. All I would have to do is make the part thicker through my equation sheet.
+
+### Presentation Preparation
+
+I am not sure if I have to document this but here is my one slide summary for my project. I put what a multitool is on the slide just in case someone didn't know what I was talking about. I put the universal fit on there and explained what it does. I put the rest of the attachment on the slide, and explained its role. I then put the two parts together hopefully showing how the part will be used in practice.
+
+<p align="center">
+  <img src="presentation.png" alt="presentation" style="width:100%; height=auto"/>
+</p>
+
+### Final Video
