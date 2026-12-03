@@ -322,11 +322,11 @@ Now that both of the parts are completed, I put it all into an assembly. When I 
   <img src="initial_assembly.png" alt="Initial Assembly" style="width:100%; height=auto"/>
 </p>
 
-If you are curious about my CAD files, here is my [main part](Initial_dESIGN.SLDPRT), my [clip](initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
+If you are curious about my CAD files, here is my [main part](Initial_Desgin.SLDPRT), my [clip](Initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
 
 ### Testing Critical Features
 
-The most important part of my design is probably the universal attachment. Even though I couldn't figure out how to make my own universal attachment on my part, I was able to find other designs online that did. This was the first part that I found with the universal fit: [oscillating saw blade](Hoja-de-Sierra-multitarea.SLDPRT). Below is a picture of it
+The most important part of my design is probably the universal attachment. Even though I couldn't figure out how to make my own universal attachment on my part, I was able to find other designs online that did. This was the first part that I found with the universal fit: [oscillating saw blade](Hoja-de-sierra-multitarea.SLDPRT). Below is a picture of it
 
 <p align="center">
   <img src="Hoja-de-sierra.JPG" alt="Online attachment" style="width:100%; height=auto"/>
