@@ -322,7 +322,7 @@ Now that both of the parts are completed, I put it all into an assembly. When I 
   <img src="initial_assembly.png" alt="Initial Assembly" style="width:100%; height=auto"/>
 </p>
 
-If you are curious about my CAD files, here is my [main part](Initial_clip.SLDPRT), my [clip](initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
+If you are curious about my CAD files, here is my [main part](Initial_dESIGN.SLDPRT), my [clip](initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
 
 ### Testing Critical Features
 
@@ -683,7 +683,7 @@ Now that I had my designed parts, I could put everything into an assembly. To fi
   <img src="final_assembly.png" alt="final assembly" style="width:100%; height=auto"/>
 </p>
 
-If you wanted to look at any of my cap files, here is a [zip file](Assem1.SLDASM) that contains all of the files I used in the assembly. 
+If you wanted to look at any of my cap files, here is a [zip file](Assem1.zip) that contains all of the files I used in the assembly. 
 
 ##### Preprocessing
 
