@@ -538,6 +538,12 @@ When making the universal fit, I decided to use the kerf I found in Lab #9. It s
   </tr>
 </table>
 
+Here is a picture once I laser cut it.
+
+<p align="center">
+  <img src="laser_cut_universal_fit.jpg" alt="laser cut universal fit" style="width:100%; height=auto"/>
+</p>
+
 #### Main Part
 
 Before I made any changes to the design, I created an equation table with important values I needed. The main values I was worried about was the fit between the laser cut wood and the PETG components.
@@ -663,7 +669,11 @@ The finishing parts for my design are to add those wood blocks to keep the sandp
   </tr>
 </table>
 
-I followed the same process as before when laser cutting the universal fit: import the sketches into inkscape and then print it into epilogue with the vector settings for 3mm wood.
+I followed the same process as before when laser cutting the universal fit: import the sketches into inkscape and then print it into epilogue with the vector settings for 3mm wood. Here is a picture of the wood blocks laser cut.
+
+<p align="center">
+  <img src="wood_blocks.jpg" alt="wood blocks" style="width:100%; height=auto"/>
+</p>
 
 ##### Assembly
 
@@ -673,7 +683,7 @@ Now that I had my designed parts, I could put everything into an assembly. To fi
   <img src="final_assembly.png" alt="final assembly" style="width:100%; height=auto"/>
 </p>
 
-If you wanted to look at any of my cap files, here is a [zip file](Assem1.SLDASM) that contains all of the files I used in the assembly.
+If you wanted to look at any of my cap files, here is a [zip file](Assem1.SLDASM) that contains all of the files I used in the assembly. 
 
 ##### Preprocessing
 
