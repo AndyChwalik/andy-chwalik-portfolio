@@ -404,3 +404,70 @@ Once I laser cut my design, here is what it looked like. I thought it came out w
 
 
 ## Part 2
+
+### Feedback
+
+When I went to class for feedback on my design, I felt a little bad because I didn't have any parts 3D printed. I thought that we were supposed to get feedback and then print out our design, but that seems to not be the case. Looking past that, I had three people review my design: James McAdam, Jack Brandon, and Juan MSCV.
+
+#### Feedback from James McAdam
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="james1.jpg" alt="front page of james" style="width:100%; height:auto;">
+    </td>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="james2.jpg" alt="back page of james" style="width:100%; height:auto;">
+    </td>
+  </tr>
+</table>
+
+Looking at James's feedback, it looks like I presented my design pretty clearly. He didn't have many concerns about the resin or the quality of the part. His only real concern is the fit that will attach the clip to the main part. I think that is good feedback, and I will take that into consideration when redesigning. I kind of knew that my fit approach wasn't the greatest, so I will have to redesign it.
+
+#### Feedback from Jack Brandon
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="jack1.jpg" alt="front page of jack" style="width:100%; height:auto;">
+    </td>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="jack2.jpg" alt="back page of jack" style="width:100%; height:auto;">
+    </td>
+  </tr>
+</table>
+
+Looking at Jack's feedback, he seemed to have more feedback. His concerns revolved around the shrinkage of the SLA component. He is saying that it would be hard to 100% get the dimensions correct when doing a snap fit between PLA and SLA if I just print the PLA component without printing the SLA component first. His other feedback was to try and make it modular so that it can be used for other attachments as well.
+
+My initial thoughts about the feedback is that I knew the shrinkage of the resin would be tough. I have had issues with it on every single one of my resin prints; however, I was thinking if I measured the final print with calipers and then adjusted my design to match those measurements, it should work just fine. I am not sure how to make it modular with the current design, so I will have to ask others what they would do and reconsider some parts.
+
+#### Feedback from Juan MSCV
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="juan1.jpg" alt="front page of juan" style="width:100%; height:auto;">
+    </td>
+    <td style="width:50%; text-align: center; vertical-align:middle;">
+      <img src="juan2.jpg" alt="back page of juan" style="width:100%; height:auto;">
+    </td>
+  </tr>
+</table>
+
+Juan's feedback is saying that the tolerances for my snap fit shouldn't be an issue if I measure them with calipers, but he said I should check the vibration data on the resin I am using to make sure it doesn't break when used. Other than that, he just said I needed to get the dimensions correct.
+
+I didn't think the resin would be an issue because I thought that the resin would be pretty thick and dense, making it hard to crack even if it is more brittle than I wanted. I am not sure how thick I can make it because I am pretty sure tools have a max thickness it supports. I am not sure on the vibrations though, and I definitely need to take that into account.
+
+### Refinement
+
+With my feedback, I wasn't really sure where to go with my approach. When I asked Dr. Fagan about my design, his main concern was the material. He was saying that the attachment part could easily shatter the resin and become pretty dangerous to use. This is kind of what my teammates were telling me as well. His suggestion was to make the attachment part out of wood because wood is a stronger material than resin. That should minimize the stress on the universal fit.
+
+Making the universal attachment part out of wood complicates things because that means I would either have to make the whole attachment out of wood or make some type of fit to attach the 3D printed part to the laser cut part. I wasn't really sure which design approach would be best, but I decided to make just the attachment part out of wood while the rest is made out of PETG.
+
+I also wanted to change how my sand paper attached to my design. I don't like the snap fit I had original designed, and I think it would be better if I could slide the sand paper into the part and then press down on it with another piece of wood. I think this would better secure the sandpaper to the part. To do this, I would have to get rid of the sloped edges I had previously. I think that is fine because if I round the edges to my part, you could use the rounded sides to get into the grooves.
+
+#### Main Part
+
+
+
+
