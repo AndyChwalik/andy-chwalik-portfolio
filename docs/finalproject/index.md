@@ -1,4 +1,4 @@
-# Final Project – [Topic]
+<img width="2559" height="1422" alt="image" src="https://github.com/user-attachments/assets/fe1400eb-99ce-4ed0-a814-19d8da1b4e08" /># Final Project – [Topic]
 
 ## Objective
 
@@ -141,5 +141,190 @@ Although I thought these were great problems to design, I was stuck between the 
 The benefits of doing the tool attachment is that I think my mom would actually use that attachment for a lot of different projects and that I would feel like I made something useful. The disadvantages of doing the tool attachment is that it will be much harder than any of these projects besides the wireless flash drive and I would have to use my worst manufacturing process so far: SLA. With the design I have in mind, I feel like SLA would be the main manufacturing process used, which could lead to a lot of issues for me.
 
 With all of that in mind, I have decided that I will be trying to create the tool attachment. Even though this will be the harder of the two, I think that this will help me understand how to use SLA and provide a useful part to my mom. The current idea I have in mind is to curve the already designed attachment my mom showed me and then put two slots in the middle of the part. This will be made from the resin. I will then use FDM to create a part to go into those lots, which should hole the sandpaper into place. That way she can send the trim at different angles and not worry about the sandpaper falling off. 
+
+### Concept Development
+
+What the attachment is actually going to look like is this U-shaped piece that has two little slots offset from the walls. Those two little slots will be where you feed the sandpaper through. I was thinking that you can then use a second part to clip and hold that sandpaper in place. Doing so should keep the sandpaper attached while being able to sand more rounded edges. Here is a drawing of what I am thinking.
+
+<p align="center">
+  <img src="initial_drawing.jpg" alt="initial drawing" style="width:100%; height=auto"/>
+</p>
+
+#### CAD
+
+##### Main Part
+
+I had issues doing the actual universal fit onto my part, so I measured the width of an already established part and used that for the width of my attachment. My attachment also won't have the universal fit because I am still unsure how to actually develop it. This may cause problems in my design later if I can't figure it out.
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="box_sketch.png" alt="box sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I first wanted to create the section that would attach to the tool. To do this, I just created a box that had the dimensions as the part I measured.  
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="box_extrude.png" alt="box extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then extruded this design by 0.31in. I thought this would be a good enough thickness to keep the SLA from cracking. This little box will have a universal fit on it so that I can attach it to the multitool.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="neck_sketch.png" alt="neck" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Next, I created the sloped face that all of the attachments have so that your hand doesn't hit against the floor. To keep dimensions simple, I just used 1in from the bottom and then put it at a 45 degree angle from the y-axis. I then offset it to the same thickness as the part with the universal fit on it. 
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="neck_extrude.png" alt="neck extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then extruded this sketch to the same width as the part with the universal fit. 
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="arc_sketch.png" alt="arc sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I could now actually start working on the sanding part. To do this, I created a plane that is even with the bottom of the last part I just made. I then created a sketch that connects the two edges with an arc. I made the arc have a 90 degree angle to make it easier when designing the clip.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="arch_extrude.png" alt="arc extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+         I then extruded this to 2in because I thought that would be enough surface to sand what my mom needs to sand. 
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="arc_removal.png" alt="arc removal" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        This left some corners on my design, so I created another sketch and then matched the edges of the areas I didn't want to include in my attachment. I then cut those edges out of the design.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="slots_sketch.png" alt="slots sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        The last thing I had to do was create some slots for the sandpaper to feed through and the clip to attach to. To do this, I just offset every wall on the curved part of my design. This gave me two boxes that should be perfect as slots for the clip and sandpaper.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="slots_extrude.png" alt="slots extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then extruded that sketch through the entire design to finish the main part of my design.
+      </div>
+    </td>
+  </tr>
+</table>
+
+##### Clip
+
+<table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="clip_sketch.png" alt="clip sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I started designing the clip by creating the distance between the two slots. When I measured it, it was 1.51in. I then created two boxes that were the same dimensions as the slots I created but with my tolerance applied to them: 0.05in.
+      </div>
+    </td>
+  </tr>
+  <table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="clip_extrude.png" alt="clip extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Next, I extruded the whole design by 0.465in. This should give me enough space to add a bridge between the two boxes and add fits at the bottom.
+      </div>
+    </td>
+  </tr>
+  <table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="bridge.png" alt="bridge" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then connected them with a bridge that is 0.1in thick. 
+      </div>
+    </td>
+  </tr>
+  <table style="width:100%;">
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="snap_fit_sketch.png" alt="snap fit sketch" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        The last thing I needed to do was create the fits on the bottom to lock everything into place. To do so, I recreated my arc from the main part of the attachment. I then offset that by my tolerance to create a little lip that should just snap into place.  
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="snap_fit_extrude.png" alt="snap fit extrude" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        I then extruded this sketch by my tolerance again because I didn't want it to be too big to where it won't fit in the slot.
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td style="width:60%; text-align: center; vertical-align:middle;">
+      <img src="removal2.png" alt="Material removal" style="width:100%; height:auto;">
+    </td>
+    <td style="width:40%; padding:28px; vertical-align:middle;"">
+      <div style="font-size:14px;">
+        Similar to the main attachment, I then cut off the extra material. I followed the same technique to do so.
+      </div>
+    </td>
+  </tr>
+  </table>
+
+##### Assembly
+
+Now that both of the parts are completed, I put it all into an assembly. When I first put it into an assembly, I noticed that the bridge on my clip was too large, so I had to change that 1.51in dimension to 1.46in. Once I did that, everything looked like I lined up how I wanted it to. It's not perfect, but that's okay since this is just a concept design and not my final design.
+
+<p align="center">
+  <img src="initial_assembly.png" alt="Initial Assembly" style="width:100%; height=auto"/>
+</p>
+
+If you are curious about my CAD files, here is my [main part](Initial_clip.SLDPRT), my [clip](initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
 
 ## Part 2
