@@ -322,7 +322,7 @@ Now that both of the parts are completed, I put it all into an assembly. When I 
   <img src="initial_assembly.png" alt="Initial Assembly" style="width:100%; height=auto"/>
 </p>
 
-If you are curious about my CAD files, here is my [main part](Initial_Desgin.SLDPRT), my [clip](Initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
+If you are curious about my CAD files, here is my [main part](Initial_Design.SLDPRT), my [clip](Initial_clip.SLDPRT), and my [assembly](initial_design.SLDASM).
 
 ### Testing Critical Features
 
