@@ -147,7 +147,7 @@ With all of that in mind, I have decided that I will be trying to create the too
 What the attachment is actually going to look like is this U-shaped piece that has two little slots offset from the walls. Those two little slots will be where you feed the sandpaper through. I was thinking that you can then use a second part to clip and hold that sandpaper in place. Doing so should keep the sandpaper attached while being able to sand more rounded edges. Here is a drawing of what I am thinking.
 
 <p align="center">
-  <img src="initial_drawing.jpg" alt="initial drawing" style="width:100%; height=auto"/>
+  <img src="initial_design.jpg" alt="initial drawing" style="width:100%; height=auto"/>
 </p>
 
 #### CAD
