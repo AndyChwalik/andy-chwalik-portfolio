@@ -332,7 +332,7 @@ If you are curious about my CAD files, here is my [main part](Initial_clip.SLDPR
 The most important part of my design is probably the universal attachment. Even though I couldn't figure out how to make my own universal attachment on my part, I was able to find other designs online that did. This was the first part that I found with the universal fit: [oscillating saw blade](Hoja-de-Sierra-multitarea.SLDPRT). Below is a picture of it
 
 <p align="center">
-  <img src="Hoja-de-sierra.jpg" alt="Online attachment" style="width:100%; height=auto"/>
+  <img src="Hoja-de-sierra.JPG" alt="Online attachment" style="width:100%; height=auto"/>
 </p>
 
 If I can use the universal fit on this attachment, it will allow me to test with different tolerances. I decided to test my designs using the laser cutter because it would be much cheaper to use than SLA. It will also give me an understanding of how tight the tolerances actually are on the multitools.
