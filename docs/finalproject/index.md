@@ -209,7 +209,7 @@ I had issues doing the actual universal fit onto my part, so I measured the widt
   </tr>
   <tr>
     <td style="width:60%; text-align: center; vertical-align:middle;">
-      <img src="arch_extrude.png" alt="arc extrude" style="width:100%; height:auto;">
+      <img src="arc_extrude.png" alt="arc extrude" style="width:100%; height:auto;">
     </td>
     <td style="width:40%; padding:28px; vertical-align:middle;"">
       <div style="font-size:14px;">
