@@ -665,10 +665,36 @@ The finishing parts for my design are to add those wood blocks to keep the sandp
 
 I followed the same process as before when laser cutting the universal fit: import the sketches into inkscape and then print it into epilogue with the vector settings for 3mm wood.
 
-#### Assembly
+##### Assembly
 
-Now that I had my designed parts, I could put everything into an assembly 
+Now that I had my designed parts, I could put everything into an assembly. To find the bolt I wanted to use, I just plugged my dimensions into ChatGPT and told it to find me a bolt that would match it on McMaster. It gave me some strange results, but I was able to find a nut and bolt that fit how I wanted it to.
 
-  
+<p align="center">
+  <img src="final_assembly.png" alt="final assembly" style="width:100%; height=auto"/>
+</p>
 
+If you wanted to look at any of my cap files, here is a [zip file](Assem1.SLDASM) that contains all of the files I used in the assembly.
 
+##### Preprocessing
+
+The only thing that I thought was super important when 3D printing was the orientation of my part. I didn't want a bunch of supports where my laser cut parts will slide because it would make it bumpy when I remove the supports. To make sure this doesn't happen, I oriented my part vertically. That way I would only need supports on the outside of my part.
+
+<p align="center">
+  <img src="initial_orientation.png" alt="initial orientation" style="width:100%; height=auto"/>
+</p>
+
+When adding supports, all I did was select the auto painting button. This has worked for me on every project in the past, so I thought it would be fine to use for this project as well. Once I had the supports in place, I went to slicing my design. When looking at the available 3D printers, it looked like the only thing that was available was PLA, so I selected generic PLA for my print. I also increased the infill% from 15% all the way to 50% to try and withstand the vibrations from the multitool. I left all of the other settings on default, and exported it to a flash drive. The print said it will take about 1 hour and 12 minutes, which isn't as long as SLA printing.
+
+<p align="center">
+  <img src="final_print_orientation.png" alt="final print orientation" style="width:100%; height=auto"/>
+</p>
+
+#### Final Assembly
+
+I forgot to record the printing process for my printed part, but I ran into no issues while printing. When it finished printing, I removed the supports and then tried to put everything together to see if it all would work. Luckily everything was able to fit on the first try. Here is what everything looks like connected without the bolt because I don't have the necessary bolt.
+
+<p align="center">
+  <img src="final_design.jpg" alt="final design" style="width:100%; height=auto"/>
+</p>
+
+I think my design turned out really well. The only thing I am concerned about is the thickness of the PLA printed part. I am worried that it may be too thin when my mom actually tests it out. I won't know until after the project is done, but it should be a simple fix if it can't hold up. All I would have to do is make the part thicker through my equation sheet.
