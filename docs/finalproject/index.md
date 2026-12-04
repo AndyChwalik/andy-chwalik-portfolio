@@ -390,7 +390,7 @@ If I can use the universal fit on this attachment, it will allow me to test with
 Once I laser cut my design, here is what it looked like. I thought it came out well, but when I went to home depot, I realized that the universal fit I copied was too large for the actual tool. This means the part I looked at online also did the universal fit incorrectly or something weird happened during copying and pasting the sketch. To make the most of my design, I overlapped what the connecting parts should be and see if the holes are big enough. When I compared both sides, I didn't notice a difference at all, so this made me come to the conclusion that my tolerance isn't large enough to be affected by the universal fit. I should be able to print at the nominal value, and it should still attach to the multitool as intended.
 
 <p align="center">
-  <img src="test_print.png" alt="test print" style="width:100%; height=auto"/>
+  <img src="test_print.jpg" alt="test print" style="width:100%; height=auto"/>
 </p>
 
 I also took note of the diameter of the fit on the tool because that would be crucial to know when I try to find a new universal fit for the final design. The universal fit looks like a circle with some legs poking out of it, so if I can find a fit that matches this diameter, there is a good chance that it will fit on the multitool as well.
