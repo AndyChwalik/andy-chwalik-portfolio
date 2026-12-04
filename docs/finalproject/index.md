@@ -397,6 +397,18 @@ I also took note of the diameter of the fit on the tool because that would be cr
 
 ### Video
 
+<p align="center">
+
+<iframe
+  width="800"
+  height="450"
+  src="https://www.youtube.com/embed/Qxka1Fmd9Es"
+  title="Final Project Part 1"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+</p>
 
 ## Part 2
 
