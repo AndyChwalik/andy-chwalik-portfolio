@@ -538,16 +538,6 @@ When making the universal fit, I decided to use the kerf I found in Lab #9. It s
       </div>
     </td>
   </tr>
-  <tr>
-    <td style="width:60%; text-align: center; vertical-align:middle;">
-      <img src="universal_fit_epilogue.png" alt="universal fit epilogue" style="width:100%; height:auto;">
-    </td>
-    <td style="width:40%; padding:28px; vertical-align:middle;"">
-      <div style="font-size:14px;">
-        Here is what it looked like once I laser cut the part out. When I tested this fit on the same multitool, it fit! That means I can move onto making the rest of the attachment.
-      </div>
-    </td>
-  </tr>
 </table>
 
 Here is a picture once I laser cut it.
