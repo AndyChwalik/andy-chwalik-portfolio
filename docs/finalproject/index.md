@@ -743,3 +743,5 @@ I am not sure if I have to document this but here is my one slide summary for my
 </iframe>
 
 </p>
+
+This whole assignment took me around 27 hours to complete.
