@@ -734,4 +734,8 @@ I am not sure if I have to document this but here is my one slide summary for my
 
 </p>
 
+## Lessons Learned
+
+I learned a lot about prototyping. I didn't show all of my different designs from design 1 to the final, but I had a lot of different ideas for how the sand paper will wrap around the attachment. Due to the nature of what I was designing for, I ran into a lot of material strength issues. I plan to develop this design further using metal; so, I learned a lot about using weaker materials to demonstrate the function of a part that may be more expensive. If I used metal from the start, it would've cost way more. Writing this down makes me think that the overall lesson I have learned from this class is using FDM printing to prototype for complex projects. I don't think this is the case for every project, but it should work for a lot of personal projects. It has also taught me that you can replace a lot of the different products you have in your house for a much cheaper cost. As long as it doesn't have as much stress as the mulitool attachment, I think 3D printing would be a good way to manufacture a lot of parts/components. 
+
 This whole assignment took me around 27 hours to complete.
